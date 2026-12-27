@@ -3,6 +3,11 @@
 Three agents on one LangGraph call each customer, collect details and build the technician schedule.
 The phone line is simulated in text or by voice (laptop speaker and microphone). All data is mock data.
 
+**Shared traces**
+
+* [Successful trace](https://aws.smith.langchain.com/o/83558d5f-730e-4cd5-adf6-640cc00b16fd/a/repair-voice-agent/projects/p/bca41370-2f74-4cc9-af95-c47311acd23a?start_time=2026-12-27T17%3A48%3A34.015916Z&peek_project=bca41370-2f74-4cc9-af95-c47311acd23a&peek=01a2b89e-5560-7475-9932-f0fa61adc65a&peeked_trace=01a2b89e-5560-7475-9932-f0fa61adc65a&peekedConversationId=run-c8d055d9&trace_id=01a2b89e-5560-7475-9932-f0fa61adc65a&run_id=01a2b89e-5560-7475-9932-f0fa61adc65a)
+* [Failed trace](https://aws.smith.langchain.com/o/83558d5f-730e-4cd5-adf6-640cc00b16fd/a/repair-voice-agent/projects/p/bca41370-2f74-4cc9-af95-c47311acd23a?start_time=2026-12-27T17%3A48%3A38.96945Z&peek_project=bca41370-2f74-4cc9-af95-c47311acd23a&peek=01a2b89e-68ba-72f2-a3b2-5e1736e311e4&peeked_trace=01a2b89e-68ba-72f2-a3b2-5e1736e311e4&peekedConversationId=run-988b8e11&trace_id=01a2b89e-68ba-72f2-a3b2-5e1736e311e4&run_id=01a2b89e-68ba-72f2-a3b2-5e1736e311e4&scroll_to=error)
+
 ## Setup
 
 Needs Python 3.11+ and Docker (or your own PostgreSQL and MongoDB).
